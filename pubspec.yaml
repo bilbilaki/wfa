@@ -1,0 +1,31 @@
+name: wfa
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  desktop_webview_window: ^0.2.3
+  flutter:
+    sdk: flutter
+  flutter_inappwebview: 
+         path: /home/esil/Documents/workspace/flutter_inappwebview/flutter_inappwebview
+  flutter_inappwebview_android:
+        path: /home/esil/Documents/workspace/flutter_inappwebview/flutter_inappwebview_android
+  flutter_inappwebview_linux: 
+          path: /home/esil/Documents/workspace/flutter_inappwebview/flutter_inappwebview_linux
+  flutter_inappwebview_platform_interface: 
+       path: /home/esil/Documents/workspace/flutter_inappwebview/flutter_inappwebview_platform_interface
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
